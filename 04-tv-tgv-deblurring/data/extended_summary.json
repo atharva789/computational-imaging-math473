@@ -1,0 +1,20 @@
+{
+  "tv": {
+    "best_iteration": 30000,
+    "best_mse": 0.0025462558619858055,
+    "final_mse": 0.0025462558619858055,
+    "final_snr": 21.218932000510232,
+    "relative_change": 3.845964510869408e-07,
+    "seconds": 38.7426160670002,
+    "first_change_below_1e6": 16557
+  },
+  "tgv": {
+    "best_iteration": 30000,
+    "best_mse": 0.0022709308418794633,
+    "final_mse": 0.0022709308418794633,
+    "final_snr": 21.71591333321034,
+    "relative_change": 4.779962605066263e-07,
+    "seconds": 53.21918885300147,
+    "first_change_below_1e6": 18962
+  }
+}

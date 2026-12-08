@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv*/
+# project 05: dataset + checkpoints are produced at run time
+05-unet-tv-segmentation/data/
+*.pt
+weights/
+# project 04: large raw arrays/trajectories (regenerate with src/run_experiment.py)
+04-tv-tgv-deblurring/data/*.npy
+04-tv-tgv-deblurring/data/*_history.csv
+04-tv-tgv-deblurring/images/*
+!04-tv-tgv-deblurring/images/camera_original.png
+04-tv-tgv-deblurring/*.log
+04-tv-tgv-deblurring/timing.log

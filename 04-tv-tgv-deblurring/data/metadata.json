@@ -1,0 +1,43 @@
+{
+  "shape": [
+    128,
+    128
+  ],
+  "noise_std": 0,
+  "noise_seed": 0,
+  "tuning_seed": 473,
+  "psf_size": 15,
+  "psf_sigma": 15,
+  "source_url": "https://raw.githubusercontent.com/scikit-image/scikit-image/v0.25.2/skimage/data/camera.png",
+  "source_sha256": "b0793d2adda0fa6ae899c03989482bff9a42d3d5690fc7e3648f2795d730c23a",
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "Linux-6.18.66+-x86_64-with-glibc2.41",
+  "blur_snr": 9.019713347335799,
+  "blur_mse": 0.04224972700901501,
+  "ramp_metrics": {
+    "tv_baseline": {
+      "slope_rmse": 0.001870670431120972,
+      "flat_fraction": 0.0006666666666666666,
+      "slope_curvature": 0.0009929941133550162
+    },
+    "tv_tuned": {
+      "slope_rmse": 0.003577275113274359,
+      "flat_fraction": 0.012,
+      "slope_curvature": 0.0022694357930886713
+    },
+    "tgv_baseline": {
+      "slope_rmse": 0.0001760846332730389,
+      "flat_fraction": 0.0,
+      "slope_curvature": 1.7460649124648028e-05
+    },
+    "tgv_tuned": {
+      "slope_rmse": 4.490460671698889e-07,
+      "flat_fraction": 0.0,
+      "slope_curvature": 6.150498710492484e-08
+    }
+  },
+  "tv_splitting_rms_difference": 0.0008899726490657853
+}

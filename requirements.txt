@@ -1,0 +1,11 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+pillow>=10
+scikit-image>=0.22
+jupyter
+nbformat
+nbconvert
+ipykernel
+torch>=2.2         # project 05 only (CPU wheels are fine)
+torchvision>=0.17  # project 05 only

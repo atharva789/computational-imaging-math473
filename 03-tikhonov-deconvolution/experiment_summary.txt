@@ -1,0 +1,7 @@
+seed=473
+noise_std=0.03
+kernel_size=5
+sigma=3.0
+best_lambda=0.01
+best_snr_db=11.3173214947
+best_mse=0.00447738587987
